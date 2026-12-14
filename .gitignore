@@ -1,0 +1,39 @@
+# ---- 依赖 ----
+node_modules/
+.pnpm-store/
+
+# ---- 运行态数据（本地看板任务 JSON，自动创建）----
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# ---- 密钥与本地配置 ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials.json
+
+# ---- 日志与缓存 ----
+logs/
+*.log
+.cache/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# ---- 临时与备份文件 ----
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.swp
+*~
+.DS_Store
+Thumbs.db
